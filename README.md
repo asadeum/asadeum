@@ -8,7 +8,7 @@
 
 | Til markazi | Stomatologiya | Mehmon uyi |
 |---|---|---|
-| [![Til markazi](https://asadeum.github.io/namuna-lingua/preview/desktop.webp)](https://asadeum.github.io/namuna-lingua/) | [![Stomatologiya](https://asadeum.github.io/namuna-dental/preview/desktop.webp)](https://asadeum.github.io/namuna-dental/) | [![Mehmon uyi](https://asadeum.github.io/namuna-hovli/preview/desktop.webp)](https://asadeum.github.io/namuna-hovli/) |
+| [![Til markazi](https://raw.githubusercontent.com/asadeum/namuna-lingua/main/preview/desktop.webp)](https://asadeum.github.io/namuna-lingua/) | [![Stomatologiya](https://raw.githubusercontent.com/asadeum/namuna-dental/main/preview/desktop.webp)](https://asadeum.github.io/namuna-dental/) | [![Mehmon uyi](https://raw.githubusercontent.com/asadeum/namuna-hovli/main/preview/desktop.webp)](https://asadeum.github.io/namuna-hovli/) |
 | 3D Yer shari, daraja testi, guruhlar jadvali | 3D implant, narx hisoblagich, qabulga yozilish | 3D xona, uch til, bron kalendari |
 | [Kod](https://github.com/asadeum/namuna-lingua) | [Kod](https://github.com/asadeum/namuna-dental) | [Kod](https://github.com/asadeum/namuna-hovli) |
 
