@@ -1,0 +1,26 @@
+# Asadbek Abduqodirov
+
+**Toshkentlik frontend dasturchi.** Kichik biznes uchun sayt va veb-ilovalar tayyorlayman: mijoz telefonidan kiradi, narxni ko‘radi va yozilib qo‘yadi.
+
+[Portfolio](https://asadeum.github.io/portfolio/) · [Telegram: @asadeum](https://t.me/asadeum)
+
+## Namuna saytlar
+
+| Til markazi | Stomatologiya | Mehmon uyi |
+|---|---|---|
+| [![Til markazi](https://asadeum.github.io/namuna-lingua/preview/desktop.webp)](https://asadeum.github.io/namuna-lingua/) | [![Stomatologiya](https://asadeum.github.io/namuna-dental/preview/desktop.webp)](https://asadeum.github.io/namuna-dental/) | [![Mehmon uyi](https://asadeum.github.io/namuna-hovli/preview/desktop.webp)](https://asadeum.github.io/namuna-hovli/) |
+| 3D Yer shari, daraja testi, guruhlar jadvali | 3D implant, narx hisoblagich, qabulga yozilish | 3D xona, uch til, bron kalendari |
+| [Kod](https://github.com/asadeum/namuna-lingua) | [Kod](https://github.com/asadeum/namuna-dental) | [Kod](https://github.com/asadeum/namuna-hovli) |
+
+Bular imkoniyatni ko‘rsatish uchun tayyorlangan namunalar, mijoz buyurtmasi emas. Claude (AI) yordamida qilingan. Registon surati: Kraftabbas, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Texnologiyalar
+
+- **Asosiy:** HTML5, CSS3, JavaScript, React
+- **Uslub:** Tailwind CSS, Bootstrap
+- **Qo‘shimcha:** Python
+- **Hozir o‘rganyapman:** kiberxavfsizlik
+
+---
+
+**In English:** I’m Asadbek, a frontend developer in Tashkent with 3 years of practice in HTML, CSS, JavaScript and React. I build websites and small web apps for local businesses. The sites above are demos with invented businesses, made with the help of Claude (AI).
