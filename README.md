@@ -6,11 +6,11 @@
 
 ## Namuna saytlar
 
-| Til markazi | Stomatologiya | Mehmon uyi |
-|---|---|---|
-| [![Til markazi](https://raw.githubusercontent.com/asadeum/namuna-lingua/main/preview/desktop.webp)](https://asadeum.github.io/namuna-lingua/) | [![Stomatologiya](https://raw.githubusercontent.com/asadeum/namuna-dental/main/preview/desktop.webp)](https://asadeum.github.io/namuna-dental/) | [![Mehmon uyi](https://raw.githubusercontent.com/asadeum/namuna-hovli/main/preview/desktop.webp)](https://asadeum.github.io/namuna-hovli/) |
-| 3D Yer shari, daraja testi, guruhlar jadvali | 3D implant, narx hisoblagich, qabulga yozilish | 3D xona, uch til, bron kalendari |
-| [Kod](https://github.com/asadeum/namuna-lingua) | [Kod](https://github.com/asadeum/namuna-dental) | [Kod](https://github.com/asadeum/namuna-hovli) |
+| Til markazi | Stomatologiya | Mehmon uyi | Restoran |
+|---|---|---|---|
+| [![Til markazi](https://raw.githubusercontent.com/asadeum/namuna-lingua/main/preview/desktop.webp)](https://asadeum.github.io/namuna-lingua/) | [![Stomatologiya](https://raw.githubusercontent.com/asadeum/namuna-dental/main/preview/desktop.webp)](https://asadeum.github.io/namuna-dental/) | [![Mehmon uyi](https://raw.githubusercontent.com/asadeum/namuna-hovli/main/preview/desktop.webp)](https://asadeum.github.io/namuna-hovli/) | [![Restoran](https://raw.githubusercontent.com/asadeum/namuna-taom/main/preview/desktop.webp)](https://asadeum.github.io/namuna-taom/) |
+| 3D Yer shari, daraja testi, guruhlar jadvali | 3D implant, narx hisoblagich, qabulga yozilish | 3D xona, uch til, bron kalendari | 3D osh, menyu va savat, stol band qilish |
+| [Kod](https://github.com/asadeum/namuna-lingua) | [Kod](https://github.com/asadeum/namuna-dental) | [Kod](https://github.com/asadeum/namuna-hovli) | [Kod](https://github.com/asadeum/namuna-taom) |
 
 Bular imkoniyatni ko‘rsatish uchun tayyorlangan namunalar, mijoz buyurtmasi emas. Claude (AI) yordamida qilingan. Registon surati: Kraftabbas, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
